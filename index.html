@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EzanVakti – Destek</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif;
+            background: #0f0f1a;
+            color: #e8e8f0;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 60px 24px;
+        }
+
+        .logo {
+            font-size: 48px;
+            text-align: center;
+            margin-bottom: 8px;
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 6px;
+            background: linear-gradient(135deg, #a78bfa, #7c3aed);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #9898b0;
+            font-size: 15px;
+            margin-bottom: 48px;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: #c4b5fd;
+        }
+
+        .section {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 28px;
+            margin-bottom: 24px;
+        }
+
+        .section p {
+            color: #b0b0c8;
+            font-size: 15px;
+            margin-bottom: 12px;
+        }
+
+        .section p:last-child {
+            margin-bottom: 0;
+        }
+
+        a {
+            color: #a78bfa;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #7c3aed, #6d28d9);
+            color: #fff;
+            padding: 12px 28px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 15px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .contact-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(124, 58, 237, 0.3);
+            text-decoration: none;
+        }
+
+        .faq-item {
+            margin-bottom: 20px;
+        }
+
+        .faq-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .faq-q {
+            font-weight: 600;
+            color: #e8e8f0;
+            margin-bottom: 4px;
+            font-size: 15px;
+        }
+
+        .faq-a {
+            color: #9898b0;
+            font-size: 14px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            color: #5a5a78;
+            font-size: 13px;
+        }
+
+        .footer a {
+            color: #7c7c9a;
+        }
+
+        .badges {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            margin-bottom: 48px;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            background: rgba(124, 58, 237, 0.15);
+            color: #c4b5fd;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .lang-switch {
+            position: absolute;
+            top: 24px;
+            right: 24px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="lang-switch">
+        <a href="index_en.html">🇬🇧 English</a>
+    </div>
+
+    <div class="container">
+        <div class="logo">🕌</div>
+        <h1>EzanVakti</h1>
+        <p class="subtitle">Reklamsız • Tamamen Ücretsiz • Namaz Vakitleri</p>
+
+        <div class="badges">
+            <span class="badge">🔕 Reklamsız</span>
+            <span class="badge">🌍 7 Dil</span>
+            <span class="badge">📱 Widget</span>
+            <span class="badge">🔔 Bildirim</span>
+        </div>
+
+        <!-- Bize Ulaşın -->
+        <div class="section">
+            <h2>📧 Bize Ulaşın</h2>
+            <p>Sorularınız, önerileriniz veya karşılaştığınız sorunlar için bize e-posta gönderin. En kısa sürede yanıt
+                vereceğiz.</p>
+            <a href="mailto:ezanvaktiapp@gmail.com" class="contact-btn">E-posta Gönder</a>
+        </div>
+
+        <!-- Sıkça Sorulan Sorular -->
+        <div class="section">
+            <h2>❓ Sıkça Sorulan Sorular</h2>
+
+            <div class="faq-item">
+                <p class="faq-q">Namaz vakitleri nasıl hesaplanıyor?</p>
+                <p class="faq-a">Vakitler, konumunuza göre astronomik hesaplama yöntemleriyle otomatik olarak
+                    hesaplanır. Diyanet İşleri Başkanlığı hesaplama yöntemi kullanılmaktadır.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="faq-q">Widget nasıl eklenir?</p>
+                <p class="faq-a">Ana ekranınızda boş bir alana uzun basın → sol üstteki "+" butonuna dokunun →
+                    EzanVakti'yi arayın → istediğiniz widget boyutunu seçin.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="faq-q">Bildirimler gelmiyor, ne yapmalıyım?</p>
+                <p class="faq-a">Ayarlar → EzanVakti → Bildirimler bölümünden bildirimlerin açık olduğundan emin olun.
+                    Ayrıca uygulama içi ayarlardan her vakit için bildirimi ayrı ayrı etkinleştirmeniz gerekir.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="faq-q">Uygulama neden konum izni istiyor?</p>
+                <p class="faq-a">Namaz vakitleri konumunuza göre hesaplanır. Konum bilginiz yalnızca cihazınızda
+                    kullanılır, sunucularımıza gönderilmez.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="faq-q">Uygulama gerçekten ücretsiz mi?</p>
+                <p class="faq-a">Evet! EzanVakti tamamen ücretsiz ve reklamsızdır. Uygulama içi satın alma yoktur.</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><a href="privacy.html">Gizlilik Politikası</a></p>
+            <p style="margin-top: 12px;">© 2025 EzanVakti</p>
+        </div>
+    </div>
+</body>
+
+</html>
